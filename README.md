@@ -19,7 +19,7 @@ I build REST APIs with C# and ASP.NET Core and write end-to-end tests with Playw
 | [MigrationAssistant](https://github.com/CristianHoracioEmmanuel/MigrationAssistant) | Upload a sample legacy .NET project, inspect the findings, and generate a migration plan. |
 | [QA Impact MCP](https://github.com/CristianHoracioEmmanuel/qa-impact-mcp) | Review fictional checkout test cases against an acceptance criterion using a local .NET MCP server. |
 | [Reto 21D](https://github.com/CristianHoracioEmmanuel/reto21d-backend) | Explore a layered ASP.NET Core API with JWT authentication and PostgreSQL. |
-| [Playwright E2E Lab](https://github.com/CristianHoracioEmmanuel/playwright-e2e-lab) | Run Playwright tests against a local .NET API and inspect the assertions. |
+| [QA Release Gate](https://github.com/CristianHoracioEmmanuel/qa-release-gate) | Reproduce an API regression in Playwright and inspect the GitHub Actions report and trace. |
 
 ## 📊 GitHub activity
 
